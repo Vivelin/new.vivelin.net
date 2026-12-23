@@ -1,5 +1,16 @@
-import "./TagList.css";
+import { ReactNode } from 'react';
+import './TagList.css';
 
-export default function TagList({ children }: { children: React.ReactNode }) {
-    return <div className="tag-list">{children}</div>;
+interface TagListProps {
+    name?: string;
+    children: ReactNode;
+}
+
+export default function TagList({ name, children }: TagListProps) {
+    return (
+        <section className="tag-list">
+            {name && <h2>{name}</h2>}
+            <div className="tags">{children}</div>
+        </section>
+    );
 }

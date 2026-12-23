@@ -1,4 +1,4 @@
-import "./Tag.css";
+import './Tag.css';
 
 interface TagProps {
     name: string;
@@ -12,6 +12,6 @@ export default function Tag({ name, children }: TagProps) {
             {children}
         </details>
     ) : (
-        <div className="tag">{name}</div>
+        <span className="tag">{name}</span>
     );
 }

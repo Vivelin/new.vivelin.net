@@ -1,11 +1,13 @@
 import { Profile } from '@/lib/constants';
 import { headers } from 'next/headers';
 import { isDev } from './env';
+import { notFound, redirect } from 'next/navigation';
 
 /**
  * Determines the currently active profile.
  *
- * Profile is determined by server configuration through the PROFILE environment variable and request host.
+ * Profile is determined by server configuration through the PROFILE environment variable and
+ * request host. If no profiles match, production builds will throw a 404 error.
  */
 export async function getProfile(): Promise<Profile> {
     if (typeof process.env.PROFILE === 'string') {
@@ -16,8 +18,6 @@ export async function getProfile(): Promise<Profile> {
                 return Profile.Private;
             case 'professional':
                 return Profile.Professional;
-            case 'all':
-                return Profile.All;
         }
     }
 
@@ -32,5 +32,17 @@ export async function getProfile(): Promise<Profile> {
             return Profile.Professional;
     }
 
-    return isDev() ? Profile.All : Profile.None;
+    if (isDev()) return Profile.All;
+
+    notFound();
+}
+
+/**
+ * Marks a server page or component as 'unprofessional', throwing a 404 if visited under the professional profile.
+ */
+export async function unprofessional() {
+    const profile = await getProfile();
+    if (profile === Profile.Professional) {
+        notFound();
+    }
 }

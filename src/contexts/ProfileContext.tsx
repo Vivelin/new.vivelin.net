@@ -2,7 +2,7 @@
 import { Profile } from '@/lib/constants';
 import { createContext, ReactNode, useContext } from 'react';
 
-const ProfileContext = createContext<Profile>(Profile.None);
+const ProfileContext = createContext<Profile>(Profile.Personal);
 
 export function ProfileProvider({
     profile,

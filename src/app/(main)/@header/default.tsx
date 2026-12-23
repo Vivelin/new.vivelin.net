@@ -1,8 +1,8 @@
 import {
-    AllProfiles,
     PersonalProfile,
     PrivateProfile,
     ProfessionalProfile,
+    Unprofessional,
 } from '@/components/Profile';
 import Link from 'next/link';
 
@@ -17,15 +17,23 @@ export default function Header() {
                     <Link href="/">Laura Verdoes</Link>
                 </ProfessionalProfile>
                 <PrivateProfile only>
-                    <Link href="/">Laura</Link>
+                    <Link href="/">Touwkonijntje</Link>
                 </PrivateProfile>
-                <AllProfiles>
-                    <Link href="/">Vivelin.net</Link>
-                </AllProfiles>
             </h1>
 
             <nav>
                 <menu>
+                    <li>
+                        <Link href="/about">About</Link>
+                    </li>
+                    <li>
+                        <Link href="/skills">Skills</Link>
+                    </li>
+                    <Unprofessional>
+                        <li>
+                            <Link href="/kink">Kink</Link>
+                        </li>
+                    </Unprofessional>
                     <li>
                         <Link href="/pages/test">Test</Link>
                     </li>

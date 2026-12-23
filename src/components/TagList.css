@@ -1,6 +1,12 @@
-.tag-list {
+.tag-list .tags {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 0.333rem;
+
+    .tag {
+        display: list-item;
+        list-style-position: inside;
+        list-style-type: none;
+    }
 }

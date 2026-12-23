@@ -4,7 +4,10 @@ import { ReactNode } from 'react';
 
 interface ShowProfileProps {
     /** The profile for which to allow rendering. */
-    profile: Profile;
+    profile?: Profile;
+
+    /** The profile for which to disallow rendering. */
+    not?: Profile;
 
     /** The contents to render if {@link profile} is the active profile. */
     children: ReactNode;
@@ -18,14 +21,22 @@ interface ShowProfileProps {
  */
 export async function ShowProfile({
     profile,
+    not,
     children,
     only = false,
 }: ShowProfileProps) {
-    const current = await getProfile();
+    if (!profile && !not) {
+        throw new Error(
+            '<ShowProfile> requires at least one of the `profile` or `not` props.',
+        );
+    }
 
-    return profile === current || (!only && current === Profile.All) ? (
-        <>{children}</>
-    ) : null;
+    const current = await getProfile();
+    if (not && current === not) return null;
+    if (only && current === Profile.All) return null;
+    if (profile && profile !== current) return null;
+
+    return <>{children}</>;
 }
 
 /**
@@ -80,14 +91,7 @@ export function AllProfiles({
     );
 }
 
-/** Renders its children only if no profiles are active. */
-export function NoProfile({
-    children,
-    ...props
-}: Omit<ShowProfileProps, 'profile' | 'only'>) {
-    return (
-        <ShowProfile profile={Profile.None} only {...props}>
-            {children}
-        </ShowProfile>
-    );
+/** Renders its children only if the professional profile is not active. */
+export function Unprofessional({ children }: { children: ReactNode }) {
+    return <ShowProfile not={Profile.Professional}>{children}</ShowProfile>;
 }

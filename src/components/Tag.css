@@ -1,4 +1,6 @@
 .tag-container {
+    display: inline-block;
+
     summary {
         cursor: pointer;
     }
@@ -15,13 +17,8 @@
 }
 
 .tag {
-    display: list-item;
-    list-style-position: inside;
     border: 1px solid currentColor;
     border-radius: 0.333rem;
-    padding: 0.333rem;
-
-    &::marker {
-        content: "#";
-    }
+    padding: 1px 0.333rem;
 }
+
