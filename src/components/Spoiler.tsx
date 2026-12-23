@@ -1,13 +1,13 @@
-"use client";
-import classNames from "classnames";
+'use client';
+import classNames from 'classnames';
 import {
     KeyboardEvent,
     MouseEvent,
     UIEvent,
     useCallback,
     useState,
-} from "react";
-import "./Spoiler.css";
+} from 'react';
+import './Spoiler.css';
 
 interface SpoilerProps {
     reason?: string;
@@ -19,7 +19,7 @@ interface SpoilerProps {
  * Renders an inline spoiler.
  */
 export default function Spoiler({
-    reason = "Spoiler",
+    reason = 'Spoiler',
     defaultVisible = false,
     children,
 }: SpoilerProps) {
@@ -38,14 +38,14 @@ export default function Spoiler({
 
     const onKeyUp = useCallback(
         (event: KeyboardEvent<HTMLSpanElement>) => {
-            if (event.key === "Enter") {
+            if (event.key === 'Enter') {
                 onInteract(event);
             }
         },
         [onInteract],
     );
 
-    const className = classNames("spoiler", {
+    const className = classNames('spoiler', {
         visible: visible,
     });
 
