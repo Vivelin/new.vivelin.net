@@ -1,16 +1,16 @@
-import { type CreativeWork, isVideo } from "@/types/CreativeWork";
+import { type CreativeWork, isVideo } from '@/types/CreativeWork';
 
 export default function Citation(props: { work: CreativeWork }) {
     const { work } = props;
 
     return (
         <>
-            {work.author && <span className="author">{work.author}</span>}
+            {work.author && <span className="author">{work.author}</span>}{' '}
             <cite>
                 <a href={work.uri} target="_blank" rel="external">
                     {work.title && (
                         <>
-                            <span className="title">“{work.title}”</span>,{" "}
+                            <span className="title">“{work.title}”</span>,{' '}
                         </>
                     )}
                     {work.series && (
@@ -18,10 +18,9 @@ export default function Citation(props: { work: CreativeWork }) {
                     )}
                 </a>
             </cite>
-
             {isVideo(work) && (
                 <>
-                    {" "}
+                    {' '}
                     {work.season && (
                         <span className="season">Season {work.season}</span>
                     )}
@@ -30,10 +29,9 @@ export default function Citation(props: { work: CreativeWork }) {
                     )}
                 </>
             )}
-
             {work.publisher && (
                 <span className="published">
-                    {" "}
+                    {' '}
                     ({work.publisher}, {work.publicationDate})
                 </span>
             )}

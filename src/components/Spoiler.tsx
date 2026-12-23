@@ -50,7 +50,6 @@ export default function Spoiler({
     });
 
     return (
-        // biome-ignore lint/a11y/useSemanticElements: button doesn't behave the same as span
         <span
             className={className}
             title={reason}

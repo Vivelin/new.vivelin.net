@@ -1,31 +1,61 @@
-import DateTime from "@/components/Date";
-import Markdown from "@/components/Markdown";
-import type { Page } from "@/types/Page";
+import DateTime from '@/components/Date';
+import Markdown from '@/components/Markdown';
+import { ApiError, apiFetch } from '@/lib/fetch';
+import { isPage } from '@/types/Page';
+import { Metadata } from 'next';
+import { forbidden, notFound, unauthorized } from 'next/navigation';
+import { cache } from 'react';
 
-export default async function SlugPage(props: PageProps<"/pages/[slug]">) {
-  const { slug } = await props.params;
+export const getPage = cache(async (slug: string) => {
+    try {
+        return await apiFetch(`/pages/${slug}`, { typeGuard: isPage });
+    } catch (e) {
+        if (e instanceof ApiError) {
+            switch (e.status) {
+                case 401:
+                    unauthorized();
+                case 403:
+                    forbidden();
+                case 404:
+                    notFound();
+            }
+        }
+        throw e;
+    }
+});
 
-  const data = await fetch(`https://localhost:7072/pages/${slug}`);
-  const page: Page = await data.json();
+export async function generateMetadata(
+    props: PageProps<'/pages/[slug]'>,
+): Promise<Metadata> {
+    const { slug } = await props.params;
+    const page = await getPage(slug);
+    return {
+        title: page.title,
+    };
+}
 
-  return (
-    <article>
-      <header>
-        <h1>{page.title}</h1>
-        <p>{page.description}</p>
-        {page.updatedOn && (
-          <p>
-            Last updated on <DateTime value={page.updatedOn} />
-          </p>
-        )}
-        {page.publishedOn && (
-          <p>
-            First published on <DateTime value={page.publishedOn} />
-          </p>
-        )}
-      </header>
+export default async function SlugPage(props: PageProps<'/pages/[slug]'>) {
+    const { slug } = await props.params;
+    const page = await getPage(slug);
 
-      <Markdown>{page.content}</Markdown>
-    </article>
-  );
+    return (
+        <article>
+            <header>
+                <h1>{page.title}</h1>
+                <p>{page.description}</p>
+                {page.updatedOn && (
+                    <p>
+                        Last updated on <DateTime value={page.updatedOn} />
+                    </p>
+                )}
+                {page.publishedOn && (
+                    <p>
+                        First published on <DateTime value={page.publishedOn} />
+                    </p>
+                )}
+            </header>
+
+            <Markdown>{page.content}</Markdown>
+        </article>
+    );
 }
