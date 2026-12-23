@@ -1,3 +1,5 @@
+import { ProfileProvider } from '@/contexts/ProfileContext';
+import { getProfile } from '@/lib/profile';
 import type { Metadata } from 'next';
 import './globals.css';
 
@@ -8,12 +10,16 @@ export const metadata: Metadata = {
     },
 };
 
-export default function RootLayout(props: LayoutProps<'/'>) {
+export default async function RootLayout(props: LayoutProps<'/'>) {
+    const profile = await getProfile();
+
     return (
         <html lang="en">
             <body>
-                {props.children}
-                {props.footer}
+                <ProfileProvider profile={profile}>
+                    {props.children}
+                    {props.footer}
+                </ProfileProvider>
             </body>
         </html>
     );
