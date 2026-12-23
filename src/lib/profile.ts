@@ -1,4 +1,4 @@
-import { Profile } from '@/constants';
+import { Profile } from '@/lib/constants';
 import { headers } from 'next/headers';
 import { isDev } from './env';
 

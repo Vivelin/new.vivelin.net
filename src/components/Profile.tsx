@@ -1,4 +1,4 @@
-import { Profile } from '@/constants';
+import { Profile } from '@/lib/constants';
 import { getProfile } from '@/lib/profile';
 import { ReactNode } from 'react';
 

@@ -1,5 +1,5 @@
 'use client';
-import { Profile } from '@/constants';
+import { Profile } from '@/lib/constants';
 import { createContext, ReactNode, useContext } from 'react';
 
 const ProfileContext = createContext<Profile>(Profile.None);
