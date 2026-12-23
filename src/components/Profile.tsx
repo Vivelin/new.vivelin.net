@@ -8,15 +8,22 @@ interface ShowProfileProps {
 
     /** The contents to render if {@link profile} is the active profile. */
     children: ReactNode;
+
+    /** true to render only for {@link profile}, false to also render when all profiles are active. The default value is false. */
+    only?: boolean;
 }
 
 /**
  * Renders its children only if the specified profile is active.
  */
-export async function ShowProfile({ profile, children }: ShowProfileProps) {
+export async function ShowProfile({
+    profile,
+    children,
+    only = false,
+}: ShowProfileProps) {
     const current = await getProfile();
 
-    return profile === current || current === Profile.All ? (
+    return profile === current || (!only && current === Profile.All) ? (
         <>{children}</>
     ) : null;
 }
@@ -26,8 +33,13 @@ export async function ShowProfile({ profile, children }: ShowProfileProps) {
  */
 export function PersonalProfile({
     children,
+    ...props
 }: Omit<ShowProfileProps, 'profile'>) {
-    return <ShowProfile profile={Profile.Personal}>{children}</ShowProfile>;
+    return (
+        <ShowProfile profile={Profile.Personal} {...props}>
+            {children}
+        </ShowProfile>
+    );
 }
 
 /**
@@ -35,23 +47,47 @@ export function PersonalProfile({
  */
 export function PrivateProfile({
     children,
+    ...props
 }: Omit<ShowProfileProps, 'profile'>) {
-    return <ShowProfile profile={Profile.Private}>{children}</ShowProfile>;
+    return (
+        <ShowProfile profile={Profile.Private} {...props}>
+            {children}
+        </ShowProfile>
+    );
 }
 
 /** Renders its children only if the professional profile is active. */
 export function ProfessionalProfile({
     children,
+    ...props
 }: Omit<ShowProfileProps, 'profile'>) {
-    return <ShowProfile profile={Profile.Professional}>{children}</ShowProfile>;
+    return (
+        <ShowProfile profile={Profile.Professional} {...props}>
+            {children}
+        </ShowProfile>
+    );
 }
 
 /** Renders its children only if all profiles are active. */
-export function AllProfiles({ children }: Omit<ShowProfileProps, 'profile'>) {
-    return <ShowProfile profile={Profile.All}>{children}</ShowProfile>;
+export function AllProfiles({
+    children,
+    ...props
+}: Omit<ShowProfileProps, 'profile' | 'only'>) {
+    return (
+        <ShowProfile profile={Profile.All} {...props}>
+            {children}
+        </ShowProfile>
+    );
 }
 
 /** Renders its children only if no profiles are active. */
-export function NoProfile({ children }: Omit<ShowProfileProps, 'profile'>) {
-    return <ShowProfile profile={Profile.None}>{children}</ShowProfile>;
+export function NoProfile({
+    children,
+    ...props
+}: Omit<ShowProfileProps, 'profile' | 'only'>) {
+    return (
+        <ShowProfile profile={Profile.None} only {...props}>
+            {children}
+        </ShowProfile>
+    );
 }

@@ -7,9 +7,7 @@ import Link from 'next/link';
 export default function Home() {
     return (
         <main>
-            <Link href="/pages/test">Test</Link>
             <PersonalProfile>
-                <h1>Vivelin</h1>
                 <h2>Video games</h2>
                 <TagList>
                     <Tag name="Exploration">
