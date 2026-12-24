@@ -19,13 +19,18 @@
             "name": "Server",
             "request": "launch",
             "command": "bun run dev",
-            "cwd": "${workspaceFolder}"
+            "cwd": "${workspaceFolder}",
+            "skipFiles": [
+                "${workspaceFolder}/node_modules/**",
+                "${workspaceFolder}/.next/**",
+            ]
         }, 
     ],
     "compounds": [
         {
             "name": "Debug",
-            "configurations": ["Server", "Firefox"]
+            "configurations": ["Server", "Firefox"],
+            "stopAll": true
         }
     ]
 }

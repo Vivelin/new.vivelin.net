@@ -34,7 +34,7 @@ export async function ShowProfile({
     const current = await getProfile();
     if (not && current === not) return null;
     if (only && current === Profile.All) return null;
-    if (profile && profile !== current) return null;
+    if (profile && profile !== current && current !== Profile.All) return null;
 
     return <>{children}</>;
 }

@@ -13,10 +13,10 @@ export default function Home() {
             <PersonalProfile>
                 <PersonalHome />
             </PersonalProfile>
-            <ProfessionalProfile>
+            <ProfessionalProfile only>
                 <ProfessionalHome />
             </ProfessionalProfile>
-            <PrivateProfile>
+            <PrivateProfile only>
                 <PrivateHome />
             </PrivateProfile>
         </main>

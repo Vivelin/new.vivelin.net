@@ -10,8 +10,8 @@ export default function Header() {
     return (
         <header>
             <h1>
-                <PersonalProfile only>
-                    <Link href="/">Vivelin.net</Link>
+                <PersonalProfile>
+                    <Link href="/">Vivelin</Link>
                 </PersonalProfile>
                 <ProfessionalProfile only>
                     <Link href="/">Laura Verdoes</Link>
