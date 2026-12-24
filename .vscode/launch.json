@@ -8,6 +8,8 @@
             "type": "firefox",
             "request": "launch",
             "reAttach": true,
+            "profile": "debug",
+            "keepProfileChanges": true,
             "name": "Firefox",
             "url": "http://localhost:3000/",
             "webRoot": "${workspaceFolder}",
