@@ -1,8 +1,9 @@
-.tag-list .tags {
+.tags {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 0.333rem;
+    margin-block: 1rem;
 
     .tag {
         display: list-item;

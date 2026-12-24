@@ -51,7 +51,7 @@ export default async function RootLayout(props: LayoutProps<'/'>) {
             <body>
                 <ProfileProvider profile={profile}>
                     {props.header}
-                    <main>{props.children}</main>
+                    {props.children}
                     {props.footer}
                 </ProfileProvider>
             </body>

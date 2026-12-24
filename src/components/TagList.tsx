@@ -7,10 +7,12 @@ interface TagListProps {
 }
 
 export default function TagList({ name, children }: TagListProps) {
-    return (
+    return name ? (
         <section className="tag-list">
-            {name && <h2>{name}</h2>}
+            <h2>{name}</h2>
             <div className="tags">{children}</div>
         </section>
+    ) : (
+        <div className="tags">{children}</div>
     );
 }

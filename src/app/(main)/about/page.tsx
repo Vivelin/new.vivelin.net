@@ -60,23 +60,42 @@ export default function AboutPage() {
                     platform="Discord"
                     name="vivelin"
                 />
-                <Social href="https://www.last.fm/user/Vivelin" platform="Last.fm" name="Vivelin" />
-                <Social href="https://bandcamp.com/vivelin" platform="Bandcamp" name="Vivelin" />
             </section>
 
-            <TagList name="Video games">
-                <Tag name="Exploration">
-                    <p>
-                        I love exploring in games; in <cite>Guild Wars 2</cite>, for example, I got
-                        100% map completion even when the PvP areas were still part of it.
-                        Completion is only a small part of it, though. In{' '}
-                        <cite>Arknights: Endfield</cite>, I love walking around Wuling just to take
-                        in the scenery.
-                    </p>
-                </Tag>
-                <Tag name="Immersion" />
-                <Tag name="Female protagonist" />
-            </TagList>
+            <section>
+                <h2>Video games</h2>
+                <TagList>
+                    <Tag name="Exploration" rank="S+">
+                        <p>
+                            I love exploring in games; in <cite>Guild Wars 2</cite>, for example, I
+                            got 100% map completion even when the PvP areas were still part of it.
+                            Completion is only a small part of it, though. In{' '}
+                            <cite>Arknights: Endfield</cite>, I love walking around Wuling just to
+                            take in the scenery.
+                        </p>
+                    </Tag>
+                    <Tag name="Immersion" rank="S+" />
+                    <Tag name="Female protagonist" rank="S" />
+                    <Tag name="Social RPG" rank="S" />
+                    <Tag name="Metroidbrainia" rank="S" />
+                    <Tag name="Metroidvania" rank="A" />
+                </TagList>
+            </section>
+
+            <section>
+                <h2>Music</h2>
+                <Social href="https://www.last.fm/user/Vivelin" platform="Last.fm" name="Vivelin" />
+                <Social href="https://bandcamp.com/vivelin" platform="Bandcamp" name="Vivelin" />
+                <TagList>
+                    <Tag name="Blue Prince OST" rank="S+" />
+                    <Tag name="Carpenter Brut" rank="S" />
+                    <Tag name="Danny Baranowksy" rank="S" />
+                    <Tag name="Video game music" rank="S" />
+                    <Tag name="Darksynth" rank="S" />
+                    <Tag name="Synthwave" rank="A" />
+                    <Tag name="Electronic" rank="A" />
+                </TagList>
+            </section>
         </article>
     );
 }

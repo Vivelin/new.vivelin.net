@@ -1,5 +1,7 @@
+import { Callout } from '@/components/Callout';
 import Tag from '@/components/Tag';
 import TagList from '@/components/TagList';
+import { IconInfoCircle } from '@tabler/icons-react';
 
 export default function SkillsPage() {
     return (
@@ -25,62 +27,102 @@ export default function SkillsPage() {
                 started making wireframes with Whimsical and later made a complete design in Figma.
             </p>
 
+            <h1>Skills</h1>
+            <Callout icon={<IconInfoCircle />}>
+                <p>The rankings are influenced by a mix of skill and preference.</p>
+                <ol>
+                    <li>
+                        <b className="sss-rank">Iridescent:</b> Highlighted skills that I have
+                        significant experience with. I might have dived into the internals or
+                        contributed to these in some way.
+                    </li>
+                    <li>
+                        <b className="s-rank">Orange:</b> Expert-level skills with up-to-date
+                        knowledge. Coworkers come to me for advice.
+                    </li>
+                    <li>
+                        <b className="a-rank">Purple:</b> Skills I’m familiar with, use on a daily
+                        basis, and/or have some advanced knowledge of.
+                    </li>
+                    <li>
+                        <b className="b-rank">Blue:</b> Basic proficiency, but not used every day,
+                        or only used indirectly.
+                    </li>
+                    <li>
+                        <b className="c-rank">Green:</b> Basic working proficiency but with outdated
+                        knowledge.
+                    </li>
+                    <li>
+                        <b className="d-rank">Gray:</b> Particulary outdated skills, mentioned only
+                        for reference, or those I have limited experience with and prefer not to
+                        use.
+                    </li>
+                    <li>
+                        <b className="f-rank">Red:</b> Skills I haven’t used in a long time and
+                        would prefer to keep that way.
+                    </li>
+                </ol>
+            </Callout>
+
             <TagList name="Languages">
-                <Tag name="C#" />
-                <Tag name="HTML" />
-                <Tag name="CSS" />
-                <Tag name="JavaScript" />
-                <Tag name="TypeScript" />
-                <Tag name="Sass" />
-                <Tag name="Visual Basic .NET" />
-                <Tag name="Visual Basic 6" />
+                <Tag name="C#" rank="S+" />
+                <Tag name="HTML" rank="S" />
+                <Tag name="CSS" rank="S" />
+                <Tag name="JavaScript" rank="A" />
+                <Tag name="TypeScript" rank="A" />
+                <Tag name="Sass" rank="B" />
+                <Tag name="Visual Basic .NET" rank="C" />
+                <Tag name="Visual Basic 6" rank="D" />
             </TagList>
 
             <TagList name="Back-end/desktop technologies">
-                <Tag name=".NET" />
-                <Tag name=".NET Framework" />
-                <Tag name="ASP.NET Core" />
-                <Tag name="Entity Framework" />
-                <Tag name="Microsoft SQL Server" />
-                <Tag name="Windows Forms" />
-                <Tag name="Windows Presentation Foundation" />
+                <Tag name=".NET" rank="S+" />
+                <Tag name="ASP.NET Core" rank="S" />
+                <Tag name="Entity Framework" rank="S" />
+                <Tag name="Microsoft SQL Server" rank="A" />
+                <Tag name=".NET Framework" rank="A" />
+                <Tag name="Windows Forms" rank="B" />
+                <Tag name="Windows Presentation Foundation" rank="C" />
             </TagList>
 
             <TagList name="Front-end technologies">
-                <Tag name="Node" />
-                <Tag name="React" />
-                <Tag name="React Router 8" />
-                <Tag name="Remix" />
-                <Tag name="Next.js" />
-                <Tag name="ASP.NET MVC" />
-                <Tag name="ASP.NET Razor Pages" />
-                <Tag name="ASP.NET Web Forms" />
-                <Tag name="Angular.js" />
+                <Tag name="React" rank="S" />
+                <Tag name="React Router 8" rank="A" />
+                <Tag name="Remix" rank="A" />
+                <Tag name="Next.js" rank="A" />
+                <Tag name="Node" rank="A" />
+                <Tag name="ASP.NET MVC" rank="B" />
+                <Tag name="ASP.NET Razor Pages" rank="B" />
+                <Tag name="ASP.NET Web Forms" rank="C" />
+                <Tag name="Angular.js" rank="F" />
             </TagList>
 
             <TagList name="Cloud/hosting">
-                <Tag name="Microsoft Azure Cloud" />
-                <Tag name="Microsoft Azure App Services" />
-                <Tag name="Microsoft Azure Blob Storage" />
-                <Tag name="Microsoft Azure SQL Server" />
-                <Tag name="Microsoft Entra" />
+                <Tag name="Microsoft Azure App Services" rank="A" />
+                <Tag name="Microsoft Azure Blob Storage" rank="A" />
+                <Tag name="Microsoft Azure SQL Server" rank="A" />
+                <Tag name="Microsoft Azure Cloud" rank="B" />
+                <Tag name="Microsoft Entra" rank="B" />
+                <Tag name="Microsoft Windows Server" rank="B" />
+                <Tag name="Linux" rank="C" />
+                <Tag name="NGINX" rank="C" />
+                <Tag name="Docker" rank="D" />
             </TagList>
 
             <TagList name="UX/UI Design">
-                <Tag name="Figma" />
-                <Tag name="Whimsical" />
+                <Tag name="Figma" rank="A" />
+                <Tag name="Whimsical" rank="C" />
             </TagList>
 
             <TagList name="Tools">
-                <Tag name="Visual Studio" />
-                <Tag name="Visual Studio Code" />
-                <Tag name="VSCodium" />
-                <Tag name="Git" />
-                <Tag name="Microsoft Azure DevOps" />
-                <Tag name="GitHub" />
-                <Tag name="NuGet" />
-                <Tag name="npm" />
-                <Tag name="bun" />
+                <Tag name="Visual Studio" rank="A" />
+                <Tag name="Visual Studio Code / VSCodium" rank="A" />
+                <Tag name="Git" rank="A" />
+                <Tag name="GitHub" rank="A" />
+                <Tag name="Microsoft Azure DevOps" rank="B" />
+                <Tag name="NuGet" rank="B" />
+                <Tag name="npm" rank="B" />
+                <Tag name="bun" rank="B" />
             </TagList>
         </article>
     );

@@ -6,6 +6,14 @@
     --font-family-ui: var(--font-alegreyaSans);
     --font-family-headers: var(--font-piazzolla);
     --font-family-title: sans-serif;
+
+    --sss-rank-foreground: white;
+    --s-rank-foreground: orange;
+    --a-rank-foreground: purple;
+    --b-rank-foreground: blue;
+    --c-rank-foreground: green;
+    --d-rank-foreground: grey;
+    --f-rank-foreground: red;
 }
 
 html {
@@ -14,5 +22,33 @@ html {
 
 :is(h1, h2, h3, h4, h5, h6) {
     font-family: var(--font-family-headers);
+}
+
+.sss-rank {
+    color: var(--sss-rank-foreground);
+}
+
+.s-rank {
+    color: var(--s-rank-foreground);
+}
+
+.a-rank {
+    color: var(--a-rank-foreground);
+}
+
+.b-rank {
+    color: var(--b-rank-foreground);
+}
+
+.c-rank {
+    color: var(--c-rank-foreground);
+}
+
+.d-rank {
+    color: var(--d-rank-foreground);
+}
+
+.f-rank {
+    color: var(--f-rank-foreground);
 }
 
