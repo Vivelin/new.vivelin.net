@@ -86,7 +86,7 @@ export default function SkillsPage() {
                 <Tag name="GitHub" />
                 <Tag name="NuGet" />
                 <Tag name="npm" />
-                <Tag name="bun" />
+                <Tag name="bun" href="https://bun.sh/" />
             </TagList>
         </article>
     );
