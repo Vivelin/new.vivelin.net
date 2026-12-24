@@ -10,50 +10,36 @@ export default function AboutPage() {
         <article>
             <h1>About me</h1>
             <p>
-                My name is Laura and go by she/her. Online, I am known as
-                Vivelin (<span className="ipa">/ˈvɪvəlɪn/</span>, or <i>Viv</i>{' '}
-                for short).
+                My name is Laura and go by she/her. Online, I am known as Vivelin (
+                <span className="ipa">/ˈvɪvəlɪn/</span>, or <i>Viv</i> for short).
             </p>
             <p>
                 You might know me as the original developer of the{' '}
-                <a
-                    href="https://github.com/TheTrackerCouncil/SMZ3Randomizer"
-                    rel="external"
-                >
+                <a href="https://github.com/TheTrackerCouncil/SMZ3Randomizer" rel="external">
                     SMZ3 Cas’ Randomizer
                 </a>
                 , a fork of the original{' '}
-                <a
-                    href="https://samus.link/"
-                    rel="external noreferrer nofollow"
-                >
+                <a href="https://samus.link/" rel="external noreferrer nofollow">
                     Super Metroid and A Link to the Past Crossover Randomizer
                 </a>
-                . Its goal was to make it more approachable and accessible, but
-                quickly grew with additional features and content developed by
-                the community. I no longer work on it myself, but some fellow
-                developers from the community keep maintaining the project. For
-                more information, see{' '}
-                <a
-                    href="https://github.com/TheTrackerCouncil/SMZ3Randomizer"
-                    rel="external"
-                >
+                . Its goal was to make it more approachable and accessible, but quickly grew with
+                additional features and content developed by the community. I no longer work on it
+                myself, but some fellow developers from the community keep maintaining the project.
+                For more information, see{' '}
+                <a href="https://github.com/TheTrackerCouncil/SMZ3Randomizer" rel="external">
                     SMZ3 Cas’ Randomizer on GitHub
                 </a>
                 .
             </p>
             <p>
-                I am also an experienced software engineer with close to 20
-                years of professional experience in programming.{' '}
-                <Link href="/skills">
-                    Learn more about my professional skills.
-                </Link>
+                I am also an experienced software engineer with close to 20 years of professional
+                experience in programming.{' '}
+                <Link href="/skills">Learn more about my professional skills.</Link>
             </p>
             <Unprofessional>
                 <p>
-                    If you’re 18+ and you <em>really</em> want to get to know
-                    me, you can <Link href="/kink">read about my kinks</Link>{' '}
-                    (no explicit imagery).
+                    If you’re 18+ and you <em>really</em> want to get to know me, you can{' '}
+                    <Link href="/kink">read about my kinks</Link> (no explicit imagery).
                 </p>
             </Unprofessional>
 
@@ -63,11 +49,7 @@ export default function AboutPage() {
                     platform="BlueSky"
                     name="@vivelin.net"
                 />
-                <Social
-                    href="https://github.com/Vivelin"
-                    platform="GitHub"
-                    name="Vivelin"
-                />
+                <Social href="https://github.com/Vivelin" platform="GitHub" name="Vivelin" />
                 <Social
                     href="https://steamcommunity.com/id/vivelin"
                     platform="Steam"
@@ -78,27 +60,18 @@ export default function AboutPage() {
                     platform="Discord"
                     name="vivelin"
                 />
-                <Social
-                    href="https://www.last.fm/user/Vivelin"
-                    platform="Last.fm"
-                    name="Vivelin"
-                />
-                <Social
-                    href="https://bandcamp.com/vivelin"
-                    platform="Bandcamp"
-                    name="Vivelin"
-                />
+                <Social href="https://www.last.fm/user/Vivelin" platform="Last.fm" name="Vivelin" />
+                <Social href="https://bandcamp.com/vivelin" platform="Bandcamp" name="Vivelin" />
             </section>
 
             <TagList name="Video games">
                 <Tag name="Exploration">
                     <p>
-                        I love exploring in games; in <cite>Guild Wars 2</cite>,
-                        for example, I got 100% map completion even when the PvP
-                        areas were still part of it. Completion is only a small
-                        part of it, though. In <cite>Arknights: Endfield</cite>,
-                        I love walking around Wuling just to take in the
-                        scenery.
+                        I love exploring in games; in <cite>Guild Wars 2</cite>, for example, I got
+                        100% map completion even when the PvP areas were still part of it.
+                        Completion is only a small part of it, though. In{' '}
+                        <cite>Arknights: Endfield</cite>, I love walking around Wuling just to take
+                        in the scenery.
                     </p>
                 </Tag>
                 <Tag name="Immersion" />

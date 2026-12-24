@@ -19,16 +19,9 @@ interface ShowProfileProps {
 /**
  * Renders its children only if the specified profile is active.
  */
-export async function ShowProfile({
-    profile,
-    not,
-    children,
-    only = false,
-}: ShowProfileProps) {
+export async function ShowProfile({ profile, not, children, only = false }: ShowProfileProps) {
     if (!profile && !not) {
-        throw new Error(
-            '<ShowProfile> requires at least one of the `profile` or `not` props.',
-        );
+        throw new Error('<ShowProfile> requires at least one of the `profile` or `not` props.');
     }
 
     const current = await getProfile();
@@ -42,10 +35,7 @@ export async function ShowProfile({
 /**
  * Renders its children only if the personal profile is active.
  */
-export function PersonalProfile({
-    children,
-    ...props
-}: Omit<ShowProfileProps, 'profile'>) {
+export function PersonalProfile({ children, ...props }: Omit<ShowProfileProps, 'profile'>) {
     return (
         <ShowProfile profile={Profile.Personal} {...props}>
             {children}
@@ -56,10 +46,7 @@ export function PersonalProfile({
 /**
  * Renders its children only if the private profile is active.
  */
-export function PrivateProfile({
-    children,
-    ...props
-}: Omit<ShowProfileProps, 'profile'>) {
+export function PrivateProfile({ children, ...props }: Omit<ShowProfileProps, 'profile'>) {
     return (
         <ShowProfile profile={Profile.Private} {...props}>
             {children}
@@ -68,10 +55,7 @@ export function PrivateProfile({
 }
 
 /** Renders its children only if the professional profile is active. */
-export function ProfessionalProfile({
-    children,
-    ...props
-}: Omit<ShowProfileProps, 'profile'>) {
+export function ProfessionalProfile({ children, ...props }: Omit<ShowProfileProps, 'profile'>) {
     return (
         <ShowProfile profile={Profile.Professional} {...props}>
             {children}
@@ -80,10 +64,7 @@ export function ProfessionalProfile({
 }
 
 /** Renders its children only if all profiles are active. */
-export function AllProfiles({
-    children,
-    ...props
-}: Omit<ShowProfileProps, 'profile' | 'only'>) {
+export function AllProfiles({ children, ...props }: Omit<ShowProfileProps, 'profile' | 'only'>) {
     return (
         <ShowProfile profile={Profile.All} {...props}>
             {children}

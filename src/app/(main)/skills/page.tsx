@@ -6,29 +6,24 @@ export default function SkillsPage() {
         <article>
             <h1>Laura Verdoes</h1>
             <p>
-                I have close to 20 years of experience with .NET. I was playing
-                around with Visual Basic 6 when I was young, and got my first
-                job as a developer at a company that was in the process of
-                migrating their codebase from Vb6 to Visual Basic .NET, and I
-                have been working with C# ever since.
+                I have close to 20 years of experience with .NET. I was playing around with Visual
+                Basic 6 when I was young, and got my first job as a developer at a company that was
+                in the process of migrating their codebase from Vb6 to Visual Basic .NET, and I have
+                been working with C# ever since.
             </p>
             <p>
-                As web technologies developed and matured, I learned the basics
-                alongside whatever the back-end technologies I was already
-                familiar with were developing, such as{' '}
-                <Tag name="ASP.NET Web Forms" />. My experience with front-end
-                (specifically, client-side) development was not a positive one;
-                I was not a fan of the ecosystem and the tooling that was
-                available at the time.
+                As web technologies developed and matured, I learned the basics alongside whatever
+                the back-end technologies I was already familiar with were developing, such as{' '}
+                <Tag name="ASP.NET Web Forms" />. My experience with front-end (specifically,
+                client-side) development was not a positive one; I was not a fan of the ecosystem
+                and the tooling that was available at the time.
             </p>
             <p>
-                These past few years, however, I discovered <Tag name="React" />
-                , which was a much better fit for me than{' '}
-                <Tag name="Angular.js" /> and plain <Tag name="JavaScript" />{' '}
-                ever were. I also started to gain an interest in UX/UI design
-                and had an opportunity to put it into practice, as I started
-                making wireframes with <Tag name="Whimsical" /> and later made a
-                complete design in <Tag name="Figma" />.
+                These past few years, however, I discovered <Tag name="React" />, which was a much
+                better fit for me than <Tag name="Angular.js" /> and plain <Tag name="JavaScript" />{' '}
+                ever were. I also started to gain an interest in UX/UI design and had an opportunity
+                to put it into practice, as I started making wireframes with{' '}
+                <Tag name="Whimsical" /> and later made a complete design in <Tag name="Figma" />.
             </p>
 
             <TagList name="Languages">
@@ -86,7 +81,7 @@ export default function SkillsPage() {
                 <Tag name="GitHub" />
                 <Tag name="NuGet" />
                 <Tag name="npm" />
-                <Tag name="bun" href="https://bun.sh/" />
+                <Tag name="bun" />
             </TagList>
         </article>
     );

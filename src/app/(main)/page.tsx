@@ -1,8 +1,4 @@
-import {
-    PersonalProfile,
-    PrivateProfile,
-    ProfessionalProfile,
-} from '@/components/Profile';
+import { PersonalProfile, PrivateProfile, ProfessionalProfile } from '@/components/Profile';
 import { PersonalHome } from './personalHome';
 import { PrivateHome } from './privateHome';
 import { ProfessionalHome } from './professionalHome';

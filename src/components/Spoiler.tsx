@@ -1,12 +1,6 @@
 'use client';
 import classNames from 'classnames';
-import {
-    KeyboardEvent,
-    MouseEvent,
-    UIEvent,
-    useCallback,
-    useState,
-} from 'react';
+import { KeyboardEvent, MouseEvent, UIEvent, useCallback, useState } from 'react';
 import './Spoiler.css';
 
 interface SpoilerProps {

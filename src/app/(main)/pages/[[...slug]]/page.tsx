@@ -25,9 +25,7 @@ export const getPage = cache(async (slug: string) => {
     }
 });
 
-export async function generateMetadata(
-    props: PageProps<'/pages/[[...slug]]'>,
-): Promise<Metadata> {
+export async function generateMetadata(props: PageProps<'/pages/[[...slug]]'>): Promise<Metadata> {
     const { slug } = await props.params;
     if (slug) {
         const page = await getPage(slug.join('/'));
@@ -56,8 +54,7 @@ export default async function SlugPage(props: PageProps<'/pages/[[...slug]]'>) {
                     )}
                     {page.publishedOn && (
                         <p>
-                            First published on{' '}
-                            <DateTime value={page.publishedOn} />
+                            First published on <DateTime value={page.publishedOn} />
                         </p>
                     )}
                 </header>

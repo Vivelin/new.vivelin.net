@@ -1,7 +1,7 @@
 import { Profile } from '@/lib/constants';
 import { headers } from 'next/headers';
+import { notFound } from 'next/navigation';
 import { isDev } from './env';
-import { notFound, redirect } from 'next/navigation';
 
 /**
  * Determines the currently active profile.

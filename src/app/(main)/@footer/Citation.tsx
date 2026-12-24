@@ -13,20 +13,14 @@ export default function Citation(props: { work: CreativeWork }) {
                             <span className="title">“{work.title}”</span>,{' '}
                         </>
                     )}
-                    {work.series && (
-                        <span className="series">{work.series}</span>
-                    )}
+                    {work.series && <span className="series">{work.series}</span>}
                 </a>
             </cite>
             {isVideo(work) && (
                 <>
                     {' '}
-                    {work.season && (
-                        <span className="season">Season {work.season}</span>
-                    )}
-                    {work.episode && (
-                        <span className="episode">Episode {work.episode}</span>
-                    )}
+                    {work.season && <span className="season">Season {work.season}</span>}
+                    {work.episode && <span className="episode">Episode {work.episode}</span>}
                 </>
             )}
             {work.publisher && (
