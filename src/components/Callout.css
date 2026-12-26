@@ -6,12 +6,17 @@
     gap: 0.5rem;
     padding: 1rem;
 
-    border: 1px solid currentColor;
+    border-left: 0.3rem solid currentColor;
     border-radius: 0.5rem;
+    background-color: alpha(from currentColor / 15%);
 
     svg {
         width: 1lh;
         height: 1lh;
+    }
+
+    .callout-content {
+        color: var(--page-foreground);
     }
 
     .callout-content > :first-child {

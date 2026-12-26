@@ -4,9 +4,9 @@ export default async function KinksPage() {
     await unprofessional();
 
     return (
-        <article>
+        <main>
             <h1>Kinks</h1>
             {/* Kinks etc. go here */}
-        </article>
+        </main>
     );
 }

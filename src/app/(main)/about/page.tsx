@@ -7,7 +7,7 @@ import { Social } from './Social';
 
 export default function AboutPage() {
     return (
-        <article>
+        <main>
             <h1>About me</h1>
             <p>
                 My name is Laura and go by she/her. Online, I am known as Vivelin (
@@ -96,6 +96,6 @@ export default function AboutPage() {
                     <Tag name="Electronic" rank="A" />
                 </TagList>
             </section>
-        </article>
+        </main>
     );
 }

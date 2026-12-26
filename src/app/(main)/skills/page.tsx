@@ -5,7 +5,7 @@ import { IconInfoCircle } from '@tabler/icons-react';
 
 export default function SkillsPage() {
     return (
-        <article>
+        <main>
             <h1>Laura Verdoes</h1>
             <p>
                 I have close to 20 years of experience with .NET. I was playing around with Visual
@@ -28,8 +28,11 @@ export default function SkillsPage() {
             </p>
 
             <h1>Skills</h1>
-            <Callout icon={<IconInfoCircle />}>
-                <p>The rankings are influenced by a mix of skill and preference.</p>
+            <Callout
+                icon={<IconInfoCircle />}
+                className="a-rank"
+                title="The rankings are influenced by a mix of skill and preference."
+            >
                 <ol>
                     <li>
                         <b className="sss-rank">Iridescent:</b> Highlighted skills that I have
@@ -124,6 +127,6 @@ export default function SkillsPage() {
                 <Tag name="npm" rank="B" />
                 <Tag name="bun" rank="B" />
             </TagList>
-        </article>
+        </main>
     );
 }

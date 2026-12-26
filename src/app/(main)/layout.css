@@ -1,0 +1,13 @@
+main {
+    max-width: 40em;
+    margin: 0 auto;
+}
+
+footer {
+    margin: 2rem;
+}
+
+footer .quote {
+    max-width: 40em;
+    margin: 0 auto;
+}

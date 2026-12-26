@@ -43,7 +43,7 @@ export default async function SlugPage(props: PageProps<'/pages/[[...slug]]'>) {
         const page = await getPage(slug.join('/'));
 
         return (
-            <main>
+            <article>
                 <header>
                     <h1>{page.title}</h1>
                     <p>{page.description}</p>
@@ -60,14 +60,14 @@ export default async function SlugPage(props: PageProps<'/pages/[[...slug]]'>) {
                 </header>
 
                 <Markdown>{page.content}</Markdown>
-            </main>
+            </article>
         );
     } else {
         return (
-            <main>
+            <article>
                 <h1>Pages</h1>
                 <Link href="/pages/test">Test</Link>
-            </main>
+            </article>
         );
     }
 }

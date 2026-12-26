@@ -2,6 +2,7 @@ import { ProfileProvider } from '@/contexts/ProfileContext';
 import { getProfile } from '@/lib/profile';
 import type { Metadata } from 'next';
 import '../globals.css';
+import './layout.css';
 import localFont from 'next/font/local';
 
 export const metadata: Metadata = {
