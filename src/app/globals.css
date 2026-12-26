@@ -1,54 +1,106 @@
-:root {
-    color-scheme: dark light;
-    font-size: 16px;
+@layer base {
+    :root {
+        color-scheme: dark only;
 
-    --font-family-prose: var(--font-piazzolla);
-    --font-family-ui: var(--font-alegreyaSans);
-    --font-family-headers: var(--font-piazzolla);
-    --font-family-title: sans-serif;
+        /* Primitives */
+        --black: black;
+        --white: white;
+        --eous-orange: #f69c31;
+        --vivian-purple: #d09cff;
+        --lumine-blue: #a3c8ff;
+        --anby-green: #b0c250;
+        --stelle-gray: #aaa9ab;
+        --laevatain-red: #f15d52;
+        --aria-pink: #ffa4b7;
 
-    --sss-rank-foreground: white;
-    --s-rank-foreground: orange;
-    --a-rank-foreground: purple;
-    --b-rank-foreground: blue;
-    --c-rank-foreground: green;
-    --d-rank-foreground: grey;
-    --f-rank-foreground: red;
-}
+        --prismatic-light: linear-gradient(
+            90deg,
+            #ffbfbf,
+            #fed8bf 14%,
+            #fffec5 28%,
+            #e9ffcd 42%,
+            #d2fdff 56%,
+            #d0e3ff 70%,
+            #e6b5ff 84%,
+            #ffb8f1
+        );
+        --prismatic-light-background: linear-gradient(
+            90deg,
+            #ffbfbf25,
+            #fed8bf25 14%,
+            #fffec525 28%,
+            #e9ffcd25 42%,
+            #d2fdff25 56%,
+            #d0e3ff25 70%,
+            #e6b5ff25 84%,
+            #ffb8f125
+        );
 
-html {
-    font: 400 1.2rem / 1.6 var(--font-family-prose);
-}
+        --font-family-prose: var(--font-piazzolla);
+        --font-family-ui: var(--font-alegreyaSans);
+        --font-family-headers: var(--font-piazzolla);
+        --font-family-title: sans-serif;
 
-:is(h1, h2, h3, h4, h5, h6) {
-    font-family: var(--font-family-headers);
-}
+        /* Semantic variables */
+        --page-background: var(--black);
+        --page-foreground: var(--white);
 
-.sss-rank {
-    color: var(--sss-rank-foreground);
-}
+        --s-rank-foreground: var(--eous-orange);
+        --a-rank-foreground: var(--vivian-purple);
+        --b-rank-foreground: var(--lumine-blue);
+        --c-rank-foreground: var(--anby-green);
+        --d-rank-foreground: var(--stelle-gray);
+        --f-rank-foreground: var(--laevatain-red);
+        --s-rank-background: alpha(from var(--eous-orange) / 15%);
+        --a-rank-background: alpha(from var(--vivian-purple) / 15%);
+        --b-rank-background: alpha(from var(--lumine-blue) / 15%);
+        --c-rank-background: alpha(from var(--anby-green) / 15%);
+        --d-rank-background: alpha(from var(--stelle-gray) / 15%);
+        --f-rank-background: alpha(from var(--laevatain-red) / 15%);
+    }
 
-.s-rank {
-    color: var(--s-rank-foreground);
-}
+    html {
+        font-size: 12px;
+    }
 
-.a-rank {
-    color: var(--a-rank-foreground);
-}
+    body {
+        font: 400 1.5rem / 1.6 var(--font-family-prose);
+        background-color: var(--page-background);
+        color: var(--page-foreground);
+    }
 
-.b-rank {
-    color: var(--b-rank-foreground);
-}
+    :is(h1, h2, h3, h4, h5, h6) {
+        font-family: var(--font-family-headers);
+    }
 
-.c-rank {
-    color: var(--c-rank-foreground);
-}
+    .sss-rank {
+        background: var(--prismatic-light);
+        background-clip: text;
+        color: transparent;
+    }
 
-.d-rank {
-    color: var(--d-rank-foreground);
-}
+    .s-rank {
+        color: var(--s-rank-foreground);
+    }
 
-.f-rank {
-    color: var(--f-rank-foreground);
+    .a-rank {
+        color: var(--a-rank-foreground);
+    }
+
+    .b-rank {
+        color: var(--b-rank-foreground);
+    }
+
+    .c-rank {
+        color: var(--c-rank-foreground);
+    }
+
+    .d-rank {
+        color: var(--d-rank-foreground);
+    }
+
+    .f-rank {
+        color: var(--f-rank-foreground);
+    }
 }
 

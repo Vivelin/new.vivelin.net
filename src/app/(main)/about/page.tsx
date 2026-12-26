@@ -39,7 +39,7 @@ export default function AboutPage() {
             <Unprofessional>
                 <p>
                     If you’re 18+ and you <em>really</em> want to get to know me, you can{' '}
-                    <Link href="/kink">read about my kinks</Link> (no explicit imagery).
+                    <Link href="/kink">read about my kinks</Link> (there’s no explicit imagery).
                 </p>
             </Unprofessional>
 
