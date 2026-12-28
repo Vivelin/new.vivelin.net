@@ -1,0 +1,11 @@
+figure.quote {
+    margin-inline: 0;
+
+    blockquote {
+        margin-inline: 0;
+    }
+
+    figcaption::before {
+        content: '— ';
+    }
+}

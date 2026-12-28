@@ -1,6 +1,7 @@
 import Markdown from '@/components/Markdown';
 import type { Quote } from '@/types/Quote';
 import Citation from './Citation';
+import './Quote.css';
 
 export default function QuoteDisplay(props: { quote: Quote }) {
     const { quote } = props;
