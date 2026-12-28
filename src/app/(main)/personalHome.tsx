@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import profile from './assets/profile/april-fei-512px.png';
+import Link from 'next/link';
 
 export function PersonalHome() {
     return (
@@ -19,6 +20,9 @@ export function PersonalHome() {
                         Vivelin <span className="pronouns">she/her</span>
                     </h1>
                     <p className="subtitle">Nothing to see here, please move along.</p>
+                    <p>
+                        <Link href="about">Learn more about me</Link>
+                    </p>
                 </hgroup>
             </header>
         </section>

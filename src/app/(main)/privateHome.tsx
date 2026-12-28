@@ -1,6 +1,7 @@
 import { unprofessional } from '@/lib/profile';
 import profile from './assets/profile/april-ymkj-624px.png';
 import Image from 'next/image';
+import Link from 'next/link';
 
 export async function PrivateHome() {
     await unprofessional();
@@ -22,6 +23,9 @@ export async function PrivateHome() {
                         Touwkonijntje <span className="pronouns">she/her</span>
                     </h1>
                     <p className="subtitle">Aro/ace lesbian rope bunny</p>
+                    <p>
+                        <Link href="kinks">See what I’m into</Link>
+                    </p>
                 </hgroup>
             </header>
         </section>

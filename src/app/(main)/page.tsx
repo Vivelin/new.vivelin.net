@@ -6,16 +6,16 @@ import './title.css';
 
 export default function Home() {
     return (
-        <main>
+        <main className="title-page">
             <PersonalProfile>
                 <PersonalHome />
             </PersonalProfile>
-            <ProfessionalProfile>
-                <ProfessionalHome />
-            </ProfessionalProfile>
             <PrivateProfile>
                 <PrivateHome />
             </PrivateProfile>
+            <ProfessionalProfile>
+                <ProfessionalHome />
+            </ProfessionalProfile>
         </main>
     );
 }
