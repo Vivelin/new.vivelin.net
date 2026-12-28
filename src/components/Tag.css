@@ -88,9 +88,17 @@ a.tag {
     }
 
     svg {
-        width: 1rem;
+        width: 1em;
         height: 1lh;
         vertical-align: bottom;
+
+        &:first-child {
+            margin-right: 0.25rem;
+        }
+
+        &:last-child {
+            margin-left: 0.25rem;
+        }
     }
 }
 

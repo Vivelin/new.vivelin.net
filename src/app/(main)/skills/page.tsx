@@ -1,4 +1,6 @@
 import { Callout } from '@/components/Callout';
+import { RankIcon } from '@/components/RankIcon';
+import { RankText } from '@/components/RankText';
 import Tag from '@/components/Tag';
 import TagList from '@/components/TagList';
 import { IconInfoCircle } from '@tabler/icons-react';
@@ -35,33 +37,33 @@ export default function SkillsPage() {
             >
                 <ol>
                     <li>
-                        <b className="sss-rank">Iridescent:</b> Highlighted skills that I have
+                        <RankText rank="S+">Iridescent:</RankText> Highlighted skills that I have
                         significant experience with. I might have dived into the internals or
                         contributed to these in some way.
                     </li>
                     <li>
-                        <b className="s-rank">Orange:</b> Expert-level skills with up-to-date
+                        <RankText rank="S">Orange:</RankText> Expert-level skills with up-to-date
                         knowledge. Coworkers come to me for advice.
                     </li>
                     <li>
-                        <b className="a-rank">Purple:</b> Skills I’m familiar with, use on a daily
-                        basis, and/or have some advanced knowledge of.
+                        <RankText rank="A">Purple:</RankText> Skills I’m familiar with, use on a
+                        daily basis, and/or have some advanced knowledge of.
                     </li>
                     <li>
-                        <b className="b-rank">Blue:</b> Basic proficiency, but not used every day,
-                        or only used indirectly.
+                        <RankText rank="B">Blue:</RankText> Basic proficiency, but not used every
+                        day, or only used indirectly.
                     </li>
                     <li>
-                        <b className="c-rank">Green:</b> Basic working proficiency but with outdated
-                        knowledge.
+                        <RankText rank="C">Green:</RankText> Basic working proficiency but with
+                        outdated knowledge.
                     </li>
                     <li>
-                        <b className="d-rank">Gray:</b> Particulary outdated skills, mentioned only
-                        for reference, or those I have limited experience with and prefer not to
-                        use.
+                        <RankText rank="D">Gray:</RankText> Particulary outdated skills, mentioned
+                        only for reference, or those I have limited experience with and prefer not
+                        to use.
                     </li>
                     <li>
-                        <b className="f-rank">Red:</b> Skills I haven’t used in a long time and
+                        <RankText rank="F">Red:</RankText> Skills I haven’t used in a long time and
                         would prefer to keep that way.
                     </li>
                 </ol>

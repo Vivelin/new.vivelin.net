@@ -1,0 +1,41 @@
+b.rank-text {
+    svg {
+        width: 1em;
+        height: 1lh;
+        vertical-align: bottom;
+    }
+
+    &.sss-rank {
+        background: var(--prismatic-light);
+        background-clip: text;
+        color: transparent;
+
+        svg {
+            color: var(--white);
+        }
+    }
+
+    &.s-rank {
+        color: var(--s-rank-foreground);
+    }
+
+    &.a-rank {
+        color: var(--a-rank-foreground);
+    }
+
+    &.b-rank {
+        color: var(--b-rank-foreground);
+    }
+
+    &.c-rank {
+        color: var(--c-rank-foreground);
+    }
+
+    &.d-rank {
+        color: var(--d-rank-foreground);
+    }
+
+    &.f-rank {
+        color: var(--f-rank-foreground);
+    }
+}
