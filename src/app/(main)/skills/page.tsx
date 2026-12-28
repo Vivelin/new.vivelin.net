@@ -29,7 +29,7 @@ export default function SkillsPage() {
                 started making wireframes with Whimsical and later made a complete design in Figma.
             </p>
 
-            <h1>Skills</h1>
+            <h2>Skills</h2>
             <Callout
                 icon={<IconInfoCircle />}
                 className="a-rank"

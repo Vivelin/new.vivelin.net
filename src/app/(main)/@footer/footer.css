@@ -1,0 +1,8 @@
+footer {
+    font-size: 1.33rem;
+    color: var(--page-foreground-muted);
+
+    .disclaimer {
+        font-weight: 700;
+    }
+}
