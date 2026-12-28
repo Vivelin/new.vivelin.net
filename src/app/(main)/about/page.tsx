@@ -3,7 +3,18 @@ import Spoiler from '@/components/Spoiler';
 import Tag from '@/components/Tag';
 import TagList from '@/components/TagList';
 import Link from 'next/link';
-import { Bandcamp, Bluesky, Discord, GitHub, Lastfm, Social, Socials, Steam } from './Social';
+import {
+    Bandcamp,
+    Bluesky,
+    Discord,
+    FFXIV,
+    GitHub,
+    InfiniteBacklog,
+    Lastfm,
+    Social,
+    Socials,
+    Steam,
+} from './Social';
 
 export default function AboutPage() {
     return (
@@ -52,6 +63,8 @@ export default function AboutPage() {
                 <h2>Video games</h2>
                 <Socials>
                     <Steam />
+                    <InfiniteBacklog />
+                    <FFXIV />
                 </Socials>
                 <TagList>
                     <Tag name="Exploration" rank="S+">

@@ -47,7 +47,11 @@
         --page-foreground-muted: alpha(from var(--page-foreground) / 75%);
 
         --border-subtle: #333333;
+        --border-subtle-hover: #404040;
+        --border-subtle-active: #4d4d4d;
         --background-subtle: #0c0c0c;
+        --background-subtle-hover: #1a1a1a;
+        --background-subtle-active: #262626;
         --foreground-subtle: #808080;
 
         --s-rank-foreground: var(--eous-orange);
@@ -65,7 +69,11 @@
 
         /* Component variables */
         --card-border: var(--border-subtle);
+        --card-border-hover: var(--border-subtle-hover);
+        --card-border-active: var(--border-subtle-active);
         --card-background: var(--background-subtle);
+        --card-background-hover: var(--background-subtle-hover);
+        --card-background-active: var(--background-subtle-active);
         --card-foreground: var(--page-foreground);
         --card-foreground-muted: var(--foreground-subtle);
     }

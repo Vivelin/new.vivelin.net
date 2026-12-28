@@ -10,6 +10,7 @@ import {
 import classNames from 'classnames';
 import { ReactNode } from 'react';
 import './Social.css';
+import { IconInfiniteBacklog } from './IconInfiniteBacklog';
 
 interface SocialProps {
     platform: string;
@@ -105,6 +106,29 @@ export function Bandcamp() {
             name="Vivelin"
             icon={<IconBrandBandcamp />}
             className="bandcamp"
+        />
+    );
+}
+
+export function InfiniteBacklog() {
+    return (
+        <Social
+            href="https://infinitebacklog.net/users/vivelin"
+            platform="Infinite Backlog"
+            name="Vivelin"
+            icon={<IconInfiniteBacklog />}
+            className="infinite-backlog"
+        />
+    );
+}
+
+export function FFXIV() {
+    return (
+        <Social
+            href="https://eu.finalfantasyxiv.com/lodestone/character/31696093/"
+            platform="Final Fantasy XIV"
+            name="April Reaupe (Spriggan, Chaos)"
+            className="ffxiv"
         />
     );
 }

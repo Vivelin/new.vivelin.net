@@ -10,7 +10,6 @@
     border-radius: 0.5rem;
     background-color: var(--card-background);
     color: var(--card-foreground);
-    padding: 1rem;
 
     a {
         color: currentColor;
@@ -21,6 +20,18 @@
         flex-wrap: nowrap;
         gap: 1rem;
         align-items: center;
+
+        padding: 1rem;
+    }
+
+    &:hover {
+        border-color: var(--card-border-hover);
+        background-color: var(--card-background-hover);
+    }
+
+    &:active {
+        border-color: var(--card-border-active);
+        background-color: var(--card-background-active);
     }
 
     svg {
@@ -60,5 +71,9 @@
 
     &.bandcamp {
         color: #1f7a8c;
+    }
+
+    &.ffxiv {
+        color: #ca3e3e;
     }
 }
