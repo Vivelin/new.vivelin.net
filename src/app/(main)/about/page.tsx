@@ -3,11 +3,16 @@ import Spoiler from '@/components/Spoiler';
 import Tag from '@/components/Tag';
 import TagList from '@/components/TagList';
 import Link from 'next/link';
-import { Social } from './Social';
+import { Bandcamp, Bluesky, Discord, GitHub, Lastfm, Social, Socials, Steam } from './Social';
 
 export default function AboutPage() {
     return (
         <main>
+            <Socials>
+                <Bluesky />
+                <Discord />
+                <GitHub />
+            </Socials>
             <h1>About me</h1>
             <p>
                 My name is Laura and go by she/her. Online, I am known as Vivelin (
@@ -43,27 +48,11 @@ export default function AboutPage() {
                 </p>
             </Unprofessional>
 
-            <section className="socials">
-                <Social
-                    href="https://bsky.app/profile/vivelin.net"
-                    platform="BlueSky"
-                    name="@vivelin.net"
-                />
-                <Social href="https://github.com/Vivelin" platform="GitHub" name="Vivelin" />
-                <Social
-                    href="https://steamcommunity.com/id/vivelin"
-                    platform="Steam"
-                    name="Vivelin"
-                />
-                <Social
-                    href="https://discordapp.com/users/85644532934266880"
-                    platform="Discord"
-                    name="vivelin"
-                />
-            </section>
-
             <section>
                 <h2>Video games</h2>
+                <Socials>
+                    <Steam />
+                </Socials>
                 <TagList>
                     <Tag name="Exploration" rank="S+">
                         <p>
@@ -84,8 +73,10 @@ export default function AboutPage() {
 
             <section>
                 <h2>Music</h2>
-                <Social href="https://www.last.fm/user/Vivelin" platform="Last.fm" name="Vivelin" />
-                <Social href="https://bandcamp.com/vivelin" platform="Bandcamp" name="Vivelin" />
+                <Socials>
+                    <Lastfm />
+                    <Bandcamp />
+                </Socials>
                 <TagList>
                     <Tag name="Blue Prince OST" rank="S+" />
                     <Tag name="Carpenter Brut" rank="S" />

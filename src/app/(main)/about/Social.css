@@ -1,0 +1,64 @@
+.socials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    grid-gap: 1rem;
+    margin-block: 1rem;
+}
+
+.social-link {
+    border: 1px solid var(--card-border);
+    border-radius: 0.5rem;
+    background-color: var(--card-background);
+    color: var(--card-foreground);
+    padding: 1rem;
+
+    a {
+        color: currentColor;
+        text-decoration: none;
+
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    svg {
+        height: 4rem;
+        width: 4rem;
+    }
+
+    .platform {
+        font: normal 700 2rem / 1 var(--font-family-ui);
+        color: currentColor;
+    }
+
+    .handle {
+        font: normal 400 1.5rem / 1 var(--font-family-ui);
+        color: var(--card-foreground-muted);
+    }
+
+    &.bluesky {
+        color: #0560ff;
+    }
+
+    &.github {
+        color: #f2f5f3;
+    }
+
+    &.steam {
+        color: var(--page-foreground);
+    }
+
+    &.discord {
+        color: #5865f2;
+    }
+
+    &.lastfm {
+        color: #d01f3c;
+    }
+
+    &.bandcamp {
+        color: #1f7a8c;
+    }
+}

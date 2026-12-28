@@ -1,5 +1,6 @@
 .title-page {
     max-width: unset;
+    width: auto;
 
     header {
         display: flex;

@@ -7,7 +7,7 @@ body {
 
 main {
     max-width: 40em;
-    width: 100%;
+    width: calc(100% - 2rem);
     margin: 1rem;
     justify-self: center;
 }
