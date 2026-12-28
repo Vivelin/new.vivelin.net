@@ -39,6 +39,11 @@ const alegreyaSans = localFont({
             weight: '700',
             style: 'normal',
         },
+        {
+            path: '../fonts/AlegreyaSans-Black.woff2',
+            weight: '1000',
+            style: 'normal',
+        },
     ],
     fallback: ['sans'],
     variable: '--font-alegreyaSans',

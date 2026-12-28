@@ -2,6 +2,7 @@ import { PersonalProfile, PrivateProfile, ProfessionalProfile } from '@/componen
 import { PersonalHome } from './personalHome';
 import { PrivateHome } from './privateHome';
 import { ProfessionalHome } from './professionalHome';
+import './title.css';
 
 export default function Home() {
     return (
@@ -9,10 +10,10 @@ export default function Home() {
             <PersonalProfile>
                 <PersonalHome />
             </PersonalProfile>
-            <ProfessionalProfile only>
+            <ProfessionalProfile>
                 <ProfessionalHome />
             </ProfessionalProfile>
-            <PrivateProfile only>
+            <PrivateProfile>
                 <PrivateHome />
             </PrivateProfile>
         </main>

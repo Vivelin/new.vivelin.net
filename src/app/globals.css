@@ -39,11 +39,12 @@
         --font-family-prose: var(--font-piazzolla);
         --font-family-ui: var(--font-alegreyaSans);
         --font-family-headers: var(--font-piazzolla);
-        --font-family-title: sans-serif;
+        --font-family-title: var(--font-alegreyaSans);
 
         /* Semantic variables */
         --page-background: var(--black);
         --page-foreground: var(--white);
+        --page-foreground-muted: alpha(from var(--page-foreground) / 60%);
 
         --s-rank-foreground: var(--eous-orange);
         --a-rank-foreground: var(--vivian-purple);
@@ -67,6 +68,11 @@
         font: 400 1.5rem / 1.6 var(--font-family-prose);
         background-color: var(--page-background);
         color: var(--page-foreground);
+        margin: 0;
+    }
+
+    main {
+        margin: 1rem;
     }
 
     :is(h1, h2, h3, h4, h5, h6) {

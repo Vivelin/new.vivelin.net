@@ -5,10 +5,11 @@ import {
     Unprofessional,
 } from '@/components/Profile';
 import Link from 'next/link';
+import './header.css';
 
 export default function Header() {
     return (
-        <header>
+        <header className="page-header">
             <h1>
                 <PersonalProfile>
                     <Link href="/">Vivelin</Link>
