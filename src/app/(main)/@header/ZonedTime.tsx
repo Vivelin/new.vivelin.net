@@ -1,3 +1,4 @@
+import { HexTime, PlainTime } from '@/components/Time';
 import './ZonedTime.css';
 
 interface ZonedTimeProps {
@@ -33,13 +34,12 @@ function TimeZoneDifference({ instant, serverTime }: TimeZoneDifferenceProps) {
 
 export function ZonedTime({ instant }: ZonedTimeProps) {
     const myTime = instant.toZonedDateTimeISO(myTZ);
-    const format = {
-        timeStyle: 'medium',
-    } satisfies Intl.DateTimeFormatOptions;
 
     return (
         <span className="zoned-time">
-            <b className="my-time">{myTime.toLocaleString(undefined, format)}</b>
+            <b className="my-time">
+                <HexTime dateTime={myTime} />
+            </b>
             <TimeZoneDifference instant={instant} serverTime={myTime} />
         </span>
     );
