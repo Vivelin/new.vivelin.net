@@ -7,6 +7,7 @@ import {
 import Link from 'next/link';
 import './header.css';
 import { HeaderWidget } from './Widget';
+import { Suspense } from 'react';
 
 export default function Header() {
     return (
@@ -39,7 +40,9 @@ export default function Header() {
                 </menu>
             </nav>
 
-            <HeaderWidget />
+            <Suspense>
+                <HeaderWidget />
+            </Suspense>
         </header>
     );
 }
