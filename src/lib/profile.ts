@@ -25,6 +25,7 @@ export async function getProfile(): Promise<Profile> {
     const host = get('x-forwarded-host') ?? get('host');
     switch (host) {
         case 'vivelin.net':
+        case 'localhost:3000':
             return Profile.Personal;
         case 'touwkonijntje.nl':
             return Profile.Private;
@@ -34,6 +35,7 @@ export async function getProfile(): Promise<Profile> {
 
     if (isDev()) return Profile.All;
 
+    console.error('Request host does not match any known profile.');
     notFound();
 }
 
