@@ -1,10 +1,15 @@
 'use client';
 
+import { Random } from './Random';
+
 interface TimeProps {
     dateTime: Temporal.ZonedDateTime;
     locale?: Intl.LocalesArgument;
 }
 
+/**
+ * Renders the time using the client's locale settings.
+ */
 export function PlainTime({ dateTime, locale = undefined }: TimeProps) {
     const format = {
         timeStyle: 'medium',
@@ -13,6 +18,7 @@ export function PlainTime({ dateTime, locale = undefined }: TimeProps) {
     return <>{dateTime.toLocaleString(locale, format)}</>;
 }
 
+/** Renders the time as hexadecimal time, e.g.  */
 export function HexTime({ dateTime, locale }: TimeProps) {
     const startOfDay = dateTime.withPlainTime('00:00:00');
     const time = dateTime.since(startOfDay).abs();

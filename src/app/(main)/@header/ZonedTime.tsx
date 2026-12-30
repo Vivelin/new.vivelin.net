@@ -1,3 +1,4 @@
+import { Random } from '@/components/Random';
 import { HexTime, PlainTime } from '@/components/Time';
 import './ZonedTime.css';
 
@@ -38,7 +39,10 @@ export function ZonedTime({ instant }: ZonedTimeProps) {
     return (
         <span className="zoned-time">
             <b className="my-time">
-                <HexTime dateTime={myTime} />
+                <Random>
+                    <PlainTime dateTime={myTime} />
+                    <HexTime dateTime={myTime} />
+                </Random>
             </b>
             <TimeZoneDifference instant={instant} serverTime={myTime} />
         </span>
