@@ -127,7 +127,8 @@
         margin-block: 1.5em 0.5em;
     }
 
-    a {
+    a:link,
+    a:visited {
         color: var(--link-foreground);
         text-decoration: 1px solid underline;
 
@@ -138,6 +139,11 @@
         &:active {
             color: var(--link-foreground-active);
         }
+    }
+
+    *:focus-visible {
+        outline: none;
+        box-shadow: 0 0 2px 2px var(--accent-foreground);
     }
 
     del {
