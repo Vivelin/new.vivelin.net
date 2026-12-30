@@ -1,0 +1,14 @@
+.zoned-time {
+    font-variant-numeric: tabular-nums;
+
+    .my-time {
+        font-weight: 400;
+    }
+
+    .tz-difference {
+        color: var(--foreground-subtle);
+        &::before {
+            content: ' – ';
+        }
+    }
+}

@@ -1,6 +1,7 @@
 .page-header {
     display: grid;
     grid-template-columns: 1fr minmax(auto, var(--content-width)) 1fr;
+    gap: 1rem;
     align-items: center;
     margin: 0.5rem 1rem;
 
@@ -19,5 +20,10 @@
         margin: 0;
 
         font: normal 400 2rem / 1.6 var(--font-family-headers);
+    }
+
+    .widget {
+        justify-self: flex-end;
+        font-family: var(--font-family-ui);
     }
 }

@@ -6,6 +6,7 @@ import {
 } from '@/components/Profile';
 import Link from 'next/link';
 import './header.css';
+import { HeaderWidget } from './Widget';
 
 export default function Header() {
     return (
@@ -37,6 +38,8 @@ export default function Header() {
                     </Unprofessional>
                 </menu>
             </nav>
+
+            <HeaderWidget />
         </header>
     );
 }
