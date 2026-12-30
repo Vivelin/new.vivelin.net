@@ -1,5 +1,4 @@
 import { Unprofessional } from '@/components/Profile';
-import Spoiler from '@/components/Spoiler';
 import Tag from '@/components/Tag';
 import TagList from '@/components/TagList';
 import Link from 'next/link';
@@ -11,7 +10,6 @@ import {
     GitHub,
     InfiniteBacklog,
     Lastfm,
-    Social,
     Socials,
     Steam,
 } from './Social';

@@ -35,9 +35,6 @@ export default function Header() {
                             <Link href="/kink">Kink</Link>
                         </li>
                     </Unprofessional>
-                    <li>
-                        <Link href="/pages/test">Test</Link>
-                    </li>
                 </menu>
             </nav>
         </header>

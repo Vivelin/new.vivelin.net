@@ -12,6 +12,7 @@
         --stelle-gray: #aaa9ab;
         --laevatain-red: #f15d52;
         --aria-pink: #ffa4b7;
+        --hot-pink: #ff3382;
 
         --prismatic-light: linear-gradient(
             90deg,
@@ -46,6 +47,19 @@
         --page-foreground: var(--white);
         --page-foreground-muted: alpha(from var(--page-foreground) / 75%);
 
+        --light: rgb(255, 238, 192);
+        --accent-foreground: var(--hot-pink);
+        --accent-foreground-hover: color-mix(
+            in oklch shorter hue,
+            var(--accent-foreground) 80%,
+            var(--light)
+        );
+        --accent-foreground-active: color-mix(
+            in oklch shorter hue,
+            var(--accent-foreground) 60%,
+            var(--light)
+        );
+
         --border-subtle: #333333;
         --border-subtle-hover: #404040;
         --border-subtle-active: #4d4d4d;
@@ -67,7 +81,11 @@
         --d-rank-background: alpha(from var(--stelle-gray) / 15%);
         --f-rank-background: alpha(from var(--laevatain-red) / 15%);
 
-        /* Component variables */
+        /* Element/component variables */
+        --link-foreground: var(--accent-foreground);
+        --link-foreground-hover: var(--accent-foreground-hover);
+        --link-foreground-active: var(--accent-foreground-active);
+
         --card-border: var(--border-subtle);
         --card-border-hover: var(--border-subtle-hover);
         --card-border-active: var(--border-subtle-active);
@@ -107,6 +125,19 @@
     h4 {
         font: normal 700 1.5rem / 1.6 var(--font-family-headers);
         margin-block: 1.5em 0.5em;
+    }
+
+    a {
+        color: var(--link-foreground);
+        text-decoration: 1px solid underline;
+
+        &:hover {
+            color: var(--link-foreground-hover);
+        }
+
+        &:active {
+            color: var(--link-foreground-active);
+        }
     }
 
     del {
