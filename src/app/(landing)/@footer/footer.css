@@ -1,0 +1,9 @@
+footer {
+    font-size: 1.33rem;
+    margin-inline: auto;
+    max-width: max-content;
+
+    .disclaimer {
+        font-weight: 700;
+    }
+}

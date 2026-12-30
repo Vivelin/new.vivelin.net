@@ -2,7 +2,7 @@ import { PersonalProfile, PrivateProfile, ProfessionalProfile } from '@/componen
 import { PersonalHome } from './personalHome';
 import { PrivateHome } from './privateHome';
 import { ProfessionalHome } from './professionalHome';
-import './title.css';
+import './landing.css';
 
 export default function Home() {
     return (

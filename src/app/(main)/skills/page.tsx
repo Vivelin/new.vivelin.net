@@ -1,6 +1,7 @@
 import { Callout } from '@/components/Callout';
 import { RankIcon } from '@/components/RankIcon';
 import { RankText } from '@/components/RankText';
+import { LinkedIn, Socials } from '@/components/Social';
 import Tag from '@/components/Tag';
 import TagList from '@/components/TagList';
 import { IconInfoCircle } from '@tabler/icons-react';
@@ -28,6 +29,9 @@ export default function SkillsPage() {
                 interest in UX/UI design and had an opportunity to put it into practice, as I
                 started making wireframes with Whimsical and later made a complete design in Figma.
             </p>
+            <Socials>
+                <LinkedIn />
+            </Socials>
 
             <h2>Skills</h2>
             <Callout

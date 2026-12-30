@@ -2,12 +2,13 @@ import { unprofessional } from '@/lib/profile';
 import profile from './assets/profile/april-ymkj-624px.png';
 import Image from 'next/image';
 import Link from 'next/link';
+import { Bluesky, BlueskyNSFW, Discord, Socials } from '@/components/Social';
 
 export async function PrivateHome() {
     await unprofessional();
 
     return (
-        <section className="title-page">
+        <section className="title-card">
             <header>
                 <Image
                     className="profile-picture"
@@ -24,10 +25,15 @@ export async function PrivateHome() {
                     </h1>
                     <p className="subtitle">Aro/ace lesbian rope bunny</p>
                     <p>
-                        <Link href="kinks">See what I’m into</Link>
+                        <Link href="kink">See what I’m into</Link>
                     </p>
                 </hgroup>
             </header>
+
+            <Socials>
+                <BlueskyNSFW />
+                <Discord />
+            </Socials>
         </section>
     );
 }

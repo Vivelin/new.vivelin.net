@@ -12,7 +12,7 @@ import {
     Lastfm,
     Socials,
     Steam,
-} from './Social';
+} from '../../../components/Social';
 
 export default function AboutPage() {
     return (

@@ -76,4 +76,8 @@
     &.ffxiv {
         color: #ca3e3e;
     }
+
+    &.linkedin {
+        color: #0b66c3;
+    }
 }

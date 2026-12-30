@@ -1,10 +1,11 @@
 import Image from 'next/image';
-import profile from './assets/profile/april-fei-512px.png';
 import Link from 'next/link';
+import profile from './assets/profile/april-fei-512px.png';
+import { Bandcamp, Bluesky, Discord, GitHub, Lastfm, Socials, Steam } from '@/components/Social';
 
 export function PersonalHome() {
     return (
-        <section className="title-page">
+        <section className="title-card">
             <header>
                 <Image
                     className="profile-picture"
@@ -25,6 +26,15 @@ export function PersonalHome() {
                     </p>
                 </hgroup>
             </header>
+
+            <Socials>
+                <Bluesky />
+                <Discord />
+                <GitHub />
+                <Steam />
+                <Lastfm />
+                <Bandcamp />
+            </Socials>
         </section>
     );
 }

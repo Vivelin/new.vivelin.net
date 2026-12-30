@@ -1,5 +1,6 @@
 import { Callout } from '@/components/Callout';
 import { RankText } from '@/components/RankText';
+import { BlueskyNSFW, Socials } from '@/components/Social';
 import Tag from '@/components/Tag';
 import TagList from '@/components/TagList';
 import { unprofessional } from '@/lib/profile';
@@ -31,6 +32,9 @@ export default async function KinksPage() {
                 just as much as I would enjoy it in the bedroom or in a scene. In fact, intercourse
                 and other sexual acts are soft/hard limits for me.
             </p>
+            <Socials>
+                <BlueskyNSFW />
+            </Socials>
 
             <h2>Favorites</h2>
             <p>A scene wouldn’t feel complete without some of these.</p>

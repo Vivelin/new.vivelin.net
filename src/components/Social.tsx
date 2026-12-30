@@ -4,13 +4,14 @@ import {
     IconBrandDiscordFilled,
     IconBrandGithubFilled,
     IconBrandLastfm,
+    IconBrandLinkedinFilled,
     IconBrandSteamFilled,
     IconExternalLink,
 } from '@tabler/icons-react';
 import classNames from 'classnames';
 import { ReactNode } from 'react';
-import './Social.css';
 import { IconInfiniteBacklog } from './IconInfiniteBacklog';
+import './Social.css';
 
 interface SocialProps {
     platform: string;
@@ -44,6 +45,18 @@ export function Bluesky() {
             href="https://bsky.app/profile/vivelin.net"
             platform="Bluesky"
             name="@vivelin.net"
+            icon={<IconBrandBluesky />}
+            className="bluesky"
+        />
+    );
+}
+
+export function BlueskyNSFW() {
+    return (
+        <Social
+            href="https://bsky.app/profile/touwkonijntje.nl"
+            platform="Bluesky"
+            name="@touwkonijntje.nl"
             icon={<IconBrandBluesky />}
             className="bluesky"
         />
@@ -129,6 +142,18 @@ export function FFXIV() {
             platform="Final Fantasy XIV"
             name="April Reaupe (Spriggan, Chaos)"
             className="ffxiv"
+        />
+    );
+}
+
+export function LinkedIn() {
+    return (
+        <Social
+            href="https://www.linkedin.com/in/laura-verdoes/"
+            platform="LinkedIn"
+            name="Laura Verdoes"
+            className="linkedin"
+            icon={<IconBrandLinkedinFilled />}
         />
     );
 }
